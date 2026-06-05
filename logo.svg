@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HGS">
+  <defs>
+    <linearGradient id="hgsTop" x1="8" y1="6" x2="56" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ad7db"/>
+      <stop offset="1" stop-color="#56c6cb"/>
+    </linearGradient>
+    <linearGradient id="hgsLeft" x1="8" y1="20" x2="32" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43b8bd"/>
+      <stop offset="1" stop-color="#2fa1a7"/>
+    </linearGradient>
+    <linearGradient id="hgsRight" x1="32" y1="34" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2c989e"/>
+      <stop offset="1" stop-color="#1f7e84"/>
+    </linearGradient>
+  </defs>
+  <!-- top face -->
+  <path d="M32 6 56 20 32 34 8 20Z" fill="url(#hgsTop)"/>
+  <!-- left face -->
+  <path d="M8 20 32 34 32 58 8 44Z" fill="url(#hgsLeft)"/>
+  <!-- right face -->
+  <path d="M56 20 32 34 32 58 56 44Z" fill="url(#hgsRight)"/>
+  <!-- inner highlight seams -->
+  <path d="M32 34 32 58M8 20 32 34 56 20" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>
